@@ -21,5 +21,12 @@
   },
   "scripts": {
     "dev": "ts-node-dev --respawn -- src/app.ts"
+  },
+  "overrides": {
+    "mocha": "^11.0.0",
+    "serialize-javascript": "^7.1.6",
+    "glob": "^13.0.7",
+    "minimatch": "^11.0.26",
+    "diff": "^8.0.3"
   }
 }
